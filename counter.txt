@@ -1,0 +1,50 @@
+<script setup>
+import { ref } from "vue";
+
+const count = ref(0);
+
+const increase = () => {
+  count.value++;
+};
+
+const decrease = () => {
+  count.value--;
+};
+</script>
+
+<template>
+  <h1>Hello Vue 3 + Vite!</h1>
+
+  <div class="counter-box">
+    <h2>Count: {{ count }}</h2>
+
+    <button @click="increase">+ 증가</button>
+    <button @click="decrease">- 감소</button>
+  </div>
+</template>
+
+<style scoped>
+.counter-box {
+  margin-top: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #42b883;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+button:hover {
+  background: #f0f0f0;
+}
+</style>
+
